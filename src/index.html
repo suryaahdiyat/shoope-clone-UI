@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="output.css" />
+    <!-- Boxicons CSS -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <title>Shoope Clone</title>
+  </head>
+  <body class="font-sans antialiased">
+    <nav class="flex items-center justify-center h-14 px-2 bg-[#ef4c29] gap-4">
+      <form
+        class="bg-[#fafafa] w-10/12 h-10 rounded-lg flex justify-center items-center px-2"
+      >
+        <div class="flex items-center justify-between w-full">
+          <div class="flex items-center justify-center">
+            <i class="text-[#949494] bx bx-search bx-sm"></i>
+            <input
+              type="text"
+              placeholder="Sweater Pria"
+              class="text-[#ef4c29] placeholder-[#ef4c29] w-full border-none focus:ring-0 active:border-none"
+            />
+          </div>
+          <i class="text-[#949494] bx bx-camera bx-sm"></i>
+        </div>
+      </form>
+      <a href="#" class="w-1/12" title="cart">
+        <i class="text-white bx bx-cart-alt bx-sm"></i>
+      </a>
+      <a href="#" class="w-1/12" title="cart">
+        <i
+          class="text-white bx bx-message-rounded-dots bx-flip-horizontal bx-sm"
+        ></i>
+      </a>
+    </nav>
+
+    <!-- {{-- bottom navbar --}} -->
+    <div
+      class="fixed bottom-0 left-0 right-0 flex items-center justify-around bg-white h-14"
+    >
+      <a
+        href="#"
+        class="flex flex-col justify-center items-center text-[#ef4c29]"
+      >
+        <i class="bx bxs-home bx-sm"></i>
+        <p class="text-xs">Beranda</p>
+      </a>
+      <a
+        href="#"
+        class="flex flex-col justify-center items-center text-[#949494] hover:text-[#ef4c29]"
+      >
+        <i class="bx bx-trending-up bx-sm"></i>
+        <p class="text-xs">Trending</p>
+      </a>
+      <a
+        href="#"
+        class="flex flex-col justify-center items-center text-[#949494] hover:text-[#ef4c29]"
+      >
+        <i class="bx bx-tv bx-sm"></i>
+        <p class="text-xs">Live & Video</p>
+      </a>
+      <a
+        href="#"
+        class="flex flex-col justify-center items-center text-[#949494] hover:text-[#ef4c29]"
+      >
+        <i class="bx bx-bell bx-sm"></i>
+        <p class="text-xs">Notifikasi</p>
+      </a>
+      <a
+        href="#"
+        class="flex flex-col justify-center items-center text-[#949494] hover:text-[#ef4c29]"
+      >
+        <i class="bx bx-user bx-sm"></i>
+        <p class="text-xs">Saya</p>
+      </a>
+    </div>
+
+    <main class="bg-[#f0f0f0] p-2">
+      <div
+        class="flex items-center justify-around bg-white rounded-lg shadow-lg h-14"
+      >
+        <div class="px-1">
+          <i class="bx bx-qr bx-sm text-[#ef4c29]"></i>
+        </div>
+        <div class="px-1 border-l-[1px] border-[#949494]/40">
+          <div class="flex items-center justify-center gap-1">
+            <i class="bx bxs-wallet bx-xs text-[#ef4c29]"></i>
+            <p class="text-[12px]">Rp.123.456</p>
+          </div>
+          <p class="text-[#949494] text-[8px]">Gratis Isi Saldo</p>
+        </div>
+        <div class="px-1 border-l-[1px] border-[#949494]/40">
+          <div class="flex items-center justify-center gap-1">
+            <i class="bx bxl-bitcoin bx-xs text-[#f8ca16]"></i>
+            <p class="text-[12px]">Cek-in!</p>
+          </div>
+          <p class="text-[#949494] text-[8px]">Klaim 25RB!</p>
+        </div>
+        <div class="px-1 border-l-[1px] border-[#949494]/40">
+          <div class="flex items-center justify-center gap-1">
+            <i class="bx bx-wallet bx-xs text-[#ef4c29]"></i>
+            <p class="text-[12px]">Kirim Uang</p>
+          </div>
+          <p class="text-[#949494] text-[8px]">Gratis</p>
+        </div>
+        <div class="px-1 border-l-[1px] border-[#949494]/40">
+          <i class="bx bxs-registered bx-sm text-[#ef4c29]"></i>
+        </div>
+      </div>
+
+      <div class="py-4 mt-2 bg-white rounded-lg shadow-lg">
+        <div class="flex items-start justify-around">
+          <div class="flex flex-col items-center justify-center w-1/5">
+            <i
+              class="bx bx-phone bx-md text-[#32a294] border border-[#949494]/20 rounded-md p-1"
+            ></i>
+            <p class="mt-2 text-[10px] text-center">
+              Pulsa, Tagihan, dan Tiket
+            </p>
+          </div>
+          <div class="flex flex-col items-center justify-center w-1/5">
+            <i
+              class="bx bxs-registered bx-md text-[#ef4c29] border border-[#949494]/20 rounded-md p-1"
+            ></i>
+            <p class="mt-2 text-[10px] text-center">Keuangan</p>
+          </div>
+          <div class="flex flex-col items-center justify-center w-1/5">
+            <i
+              class="bx bxs-crown bx-md text-[#ef4c29] border border-[#949494]/20 rounded-md p-1"
+            ></i>
+            <p class="mt-2 text-[10px] text-center">VIP</p>
+          </div>
+          <div class="flex flex-col items-center justify-center w-1/5">
+            <i
+              class="bx bxs-joystick bx-md text-[#ef4c29] border border-[#949494]/20 rounded-md p-1"
+            ></i>
+            <p class="mt-2 text-[10px] text-center">Games</p>
+          </div>
+          <div class="flex flex-col items-center justify-center w-1/5">
+            <i
+              class="bx bxs-discount bx-md text-[#ef4c29] border border-[#949494]/20 rounded-md p-1"
+            ></i>
+            <p class="mt-2 text-[10px] text-center">Diskon 25%</p>
+          </div>
+        </div>
+        <div class="flex w-8 mx-auto overflow-hidden rounded-lg">
+          <div class="w-4 h-[5px] bg-[#ef4c29]"></div>
+          <div class="w-4 h-[5px] bg-[#949494]"></div>
+        </div>
+      </div>
+
+      <div class="flex gap-2 mt-2">
+        <div class="w-1/2 p-2 bg-white rounded-lg shadow-lg">
+          <p class="text-[#ef4c29] pb-1 font-bold">
+            Live <span class="text-[#949494]">></span>
+          </p>
+          <div class="flex justify-center gap-1">
+            <img src="https://placehold.co/40x80" class="w-1/2" alt="" />
+            <img src="https://placehold.co/40x80" class="w-1/2" alt="" />
+          </div>
+        </div>
+        <div class="w-1/2 p-2 bg-white rounded-lg shadow-lg">
+          <p class="text-[#ef4c29] pb-1 font-bold">
+            Video <span class="text-[#949494]">></span>
+          </p>
+          <div class="flex justify-center gap-1">
+            <img src="https://placehold.co/40x80" class="w-1/2" alt="" />
+            <img src="https://placehold.co/40x80" class="w-1/2" alt="" />
+          </div>
+        </div>
+      </div>
+      <div
+        class="grid grid-cols-2 gap-1 p-2 mt-2 bg-white rounded-lg shadow-lg"
+      >
+        <img src="https://placehold.co/300x300" alt="" />
+        <img src="https://placehold.co/300x300" alt="" />
+        <img src="https://placehold.co/300x300" alt="" />
+        <img src="https://placehold.co/300x300" alt="" />
+        <img src="https://placehold.co/300x300" alt="" />
+        <img src="https://placehold.co/300x300" alt="" />
+      </div>
+    </main>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+  </body>
+</html>
